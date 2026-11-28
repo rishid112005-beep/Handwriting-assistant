@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# datasets and model weights - large, downloadable, never committed
+data/hasyv2/
+data/mnist/
+data/emnist/
+models/*.pt
+models/*.pth
+
+# generated outputs / logs
+outputs/*.png
+outputs/*.json
+outputs/*.txt
+!outputs/.gitkeep
